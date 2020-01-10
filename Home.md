@@ -1,4 +1,4 @@
-**1. Hvað er leikjavél?
+1. Hvað er leikjavél?
 
 1. Útskýrðu e. GameLoop í Unity.
 
@@ -10,7 +10,7 @@
 
 1. Hvað er e. tags og e. layers?
 
-1. Útskýrðu stuttlega hlutverk eftirfarandi glugga/svæði í Unity:**
+1. Útskýrðu stuttlega hlutverk eftirfarandi glugga/svæði í Unity:
 
 * i. Scene view
 * ii. Game view
