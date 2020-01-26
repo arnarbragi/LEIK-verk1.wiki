@@ -20,13 +20,18 @@
 
       i. Scene view
               Scene view er þar sem þú getur séð hlutina þína og fært þá til. Hér getur þú fært alla hlutina til og séð hvernig allt lítur út. 
+
       ii. Game view
               Hér sérðu hvernig allt lítur út þegar leikurinn er spilaður. Ef þú prófar leikinn þá notaru mest game view til að sjá hvernig leikurinn spilar.
+
       iii. Project
               Hér geturu séð allar möppurnar þínar og alla hlutina sem þú geymir í þeim. Þú getur séð prefabs og dregið þau inn í scene view eða dregið eitthvað material á playerinn þinn. Hér eru líka öll scenes, scripts, animations og margt fleira.
+
       iv. Hierarchy
               Hér getur þú séð öll game objects og prefabs. Þú getur líka dregið hlutina upp og niður í hierarchy eða sett hlutina sem child hjá einhverjum öðrum hlut og þá verður sá hlutur parent.
+
       v. Inspector
               Hér breytiru öllum eiginleikum hlutanna í leiknum. Þú getur breytt stærð, staðsetningu, lit, bætt við component sem er til eða búið til þinn eigin component. Þú getur stjórnað öllu um hlutina þína.
+
 
 https://youtu.be/_DRZWZ2Oj98
