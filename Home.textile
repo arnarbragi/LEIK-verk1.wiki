@@ -1,22 +1,22 @@
 1. Hvað er leikjavél?
        Leikjavél er hugbúnaðurinn sem veitir leikjaframleiðendum nauðsynlegt sett af eiginleikum til að smíða leiki fljótt og vel. Nokkrar frægar leikjavélar eru Unity, Unreal, Godot og CryEngine.
 
-1. Útskýrðu e. GameLoop í Unity.
+2. Útskýrðu e. GameLoop í Unity.
        Gameloop er loop sem runnar á meðan leikurinn runnar. Þetta er eins og while loop sem hættir ekki fyrr en þú slekkur á leiknum. Tölvan fer í gegnum loopið og breytir því sem á að breyta eftir því sem stendur í loopinu.
 
-1. Hvað er e. asset? Nefndu algengar tegundir.
+3. Hvað er e. asset? Nefndu algengar tegundir.
        Asset er hlutur sem þú getur notað í leiknum. Það getur verið allskonar hlutir eins og myndir, hljóð, prefabs, scripts, materials og margt fleira.
 
-1. Hvað er e. game object og hvernig tengist það e. components í e. Inspector?
+4. Hvað er e. game object og hvernig tengist það e. components í e. Inspector?
        Game object er hlutur sem þú setur inn í leikinn þinn. Í Inspector getur þú breytt eiginleikum hlutsins eins og stærð, staðsetning og jafnvel bætt við hlutum eins og physics eða collision. Svo er hægt að skrifa sín eigin scripts um hlutinn og gert með hann hvað sem þú vilt.
 
-1. Hvað er líkt og ólíkt með game object og e. prefab?
+5. Hvað er líkt og ólíkt með game object og e. prefab?
        Game object er bara einn hlutur en prefab er sami hluturinn á mörgum stöðum. Það þýðir að ef þú hefur mörg game object sem eru alveg eins og vilt breyta einhverju á þeim þyrftiru að breyta því hjá öllum game objectunum. En ef þú notar prefab þá þarftu bara að breyta einu sinni og allir prefab hlutirnir breytast.
 
-1. Hvað er e. tags og e. layers?
+6. Hvað er e. tags og e. layers?
        Tag er notað til að merkja hluti og layers er notað til að setja hluti í hópa svo ef þú vilt að eitthvað gerist við hópinn t.d. skjóta alla sem eru í hópnum, þá með því að setja það layer á hlutinn verður hann skotinn.
 
-1. Útskýrðu stuttlega hlutverk eftirfarandi glugga/svæði í Unity:
+7. Útskýrðu stuttlega hlutverk eftirfarandi glugga/svæði í Unity:
 
       i. Scene view
               Scene view er þar sem þú getur séð hlutina þína og fært þá til. Hér getur þú fært alla hlutina til og séð hvernig allt lítur út. 
